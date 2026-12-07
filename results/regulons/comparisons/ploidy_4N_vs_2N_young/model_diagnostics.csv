@@ -1,0 +1,2 @@
+"comparison_id","method","resource","resource_origin","group_var","group1","group2","n_group1_cells","n_group2_cells","n_group1_mice","n_group2_mice","n_regulators_tested","minsize","min_observed_targets"
+"D_ploidy_4N_vs_2N_young","viper","CollecTRI_mouse","CollecTRI_mouse","ploidy_class","2N","4N",339,168,2,2,24,10,30

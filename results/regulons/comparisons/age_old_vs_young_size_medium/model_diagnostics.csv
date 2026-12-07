@@ -1,0 +1,2 @@
+"comparison_id","method","resource","resource_origin","group_var","group1","group2","n_group1_cells","n_group2_cells","n_group1_mice","n_group2_mice","n_regulators_tested","minsize","min_observed_targets"
+"E_age_old_vs_young_size_medium","viper","CollecTRI_mouse","CollecTRI_mouse","condition","young","old",174,185,2,2,24,10,30

@@ -1,0 +1,2 @@
+"comparison_id","method","resource","resource_origin","group_var","group1","group2","n_group1_cells","n_group2_cells","n_group1_mice","n_group2_mice","n_regulators_tested","minsize","min_observed_targets"
+"F_size_large_vs_small_young","viper","CollecTRI_mouse","CollecTRI_mouse","size_bin","small","large",176,174,2,2,24,10,30

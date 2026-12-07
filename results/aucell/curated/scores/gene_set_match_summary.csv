@@ -1,0 +1,13 @@
+pathway,n_genes_in_file,n_genes_matched,kept_for_aucell
+Chromatin DNA Content,17,8,TRUE
+Cytosolic Chaperone Stress,14,11,TRUE
+ER Proteostasis UPR,18,18,TRUE
+Epithelial Cytoskeletal Architecture,22,19,TRUE
+FAO Hepatocyte Metabolic,33,32,TRUE
+Growth Ribosome Biogenesis,9,7,TRUE
+Mitochondrial Proteostasis,7,7,TRUE
+OXPHOS Mitochondrial,31,27,TRUE
+Oxidative Stress Redox,24,20,TRUE
+RNA Processing Splicing,22,19,TRUE
+Senescence Stress Arrest,10,8,TRUE
+Translation Biosynthetic,25,23,TRUE

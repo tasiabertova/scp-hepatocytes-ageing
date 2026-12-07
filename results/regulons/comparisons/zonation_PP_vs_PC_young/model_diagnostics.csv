@@ -1,0 +1,2 @@
+"comparison_id","method","resource","resource_origin","group_var","group1","group2","n_group1_cells","n_group2_cells","n_group1_mice","n_group2_mice","n_regulators_tested","minsize","min_observed_targets"
+"B_zonation_PP_vs_PC_young","viper","CollecTRI_mouse","CollecTRI_mouse","zone_edge","PC","PP",131,131,2,2,24,10,30

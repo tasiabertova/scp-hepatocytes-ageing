@@ -1,0 +1,49 @@
+"pathway","condition","mouse_id","mean_auc","median_auc","n_cells"
+"Chromatin DNA Content","young","young_1",0.0653722532991316,0.0531376518218624,262
+"Chromatin DNA Content","young","young_2",0.0496453626726829,0.0227732793522267,262
+"Chromatin DNA Content","old","old_1",0.0645045510667011,0.0430161943319838,282
+"Chromatin DNA Content","old","old_2",0.074525695203759,0.0501012145748988,274
+"Cytosolic Chaperone Stress","young","young_1",0.0382532621926941,0.026080476900149,262
+"Cytosolic Chaperone Stress","young","young_2",0.038130965518026,0.0331594634873323,262
+"Cytosolic Chaperone Stress","old","old_1",0.0261993848495418,0.0029806259314456,282
+"Cytosolic Chaperone Stress","old","old_2",0.0307336255942215,0.0104321907600596,274
+"ER Proteostasis UPR","young","young_1",0.0141148008574813,0,262
+"ER Proteostasis UPR","young","young_2",0.0169062675585045,0,262
+"ER Proteostasis UPR","old","old_1",0.0132966254700701,0,282
+"ER Proteostasis UPR","old","old_2",0.0447760427895326,0.0260196905766526,274
+"Epithelial Cytoskeletal Architecture","young","young_1",0.0481763828642638,0.042149866190901,262
+"Epithelial Cytoskeletal Architecture","young","young_2",0.0465982526506459,0.0385816235504014,262
+"Epithelial Cytoskeletal Architecture","old","old_1",0.0601729711946654,0.0515165031222123,282
+"Epithelial Cytoskeletal Architecture","old","old_2",0.0538313028643612,0.0439339875111508,274
+"FAO Hepatocyte Metabolic","young","young_1",0.0679802228459932,0.0568946188340807,262
+"FAO Hepatocyte Metabolic","young","young_2",0.064689735734091,0.0577354260089686,262
+"FAO Hepatocyte Metabolic","old","old_1",0.0724575024647775,0.0658632286995516,282
+"FAO Hepatocyte Metabolic","old","old_2",0.0536561814670551,0.0473654708520179,274
+"Growth Ribosome Biogenesis","young","young_1",0.0710767931895733,0.0535714285714286,262
+"Growth Ribosome Biogenesis","young","young_2",0.0570892109614099,0.0236175115207373,262
+"Growth Ribosome Biogenesis","old","old_1",0.0298231852796026,0,282
+"Growth Ribosome Biogenesis","old","old_2",0.0246266271990312,0,274
+"Mitochondrial Proteostasis","young","young_1",0.014251415907412,0,262
+"Mitochondrial Proteostasis","young","young_2",0.0105357582579942,0,262
+"Mitochondrial Proteostasis","old","old_1",0.0110141517142203,0,282
+"Mitochondrial Proteostasis","old","old_2",0.0081107672642874,0,274
+"OXPHOS Mitochondrial","young","young_1",0.0277554573456542,0.0139701104613385,262
+"OXPHOS Mitochondrial","young","young_2",0.0325307897960904,0.0162443144899285,262
+"OXPHOS Mitochondrial","old","old_1",0.0406073299876958,0.032488628979857,282
+"OXPHOS Mitochondrial","old","old_2",0.0448734366329449,0.0316764132553606,274
+"Oxidative Stress Redox","young","young_1",0.05375345135618,0.0431914893617021,262
+"Oxidative Stress Redox","young","young_2",0.0604628877700179,0.0523404255319149,262
+"Oxidative Stress Redox","old","old_1",0.0481062320808812,0.0438297872340426,282
+"Oxidative Stress Redox","old","old_2",0.0269855567634726,0.021063829787234,274
+"RNA Processing Splicing","young","young_1",0.0916507207986326,0.0840767172167707,262
+"RNA Processing Splicing","young","young_2",0.0751390865571225,0.0617752007136485,262
+"RNA Processing Splicing","old","old_1",0.0409256552849849,0.0294380017841213,282
+"RNA Processing Splicing","old","old_2",0.0285882651699148,0.0178412132024978,274
+"Senescence Stress Arrest","young","young_1",0.0398097784096177,0,262
+"Senescence Stress Arrest","young","young_2",0.0477717340915412,0.0258097165991903,262
+"Senescence Stress Arrest","old","old_1",0.0397285152324346,0,282
+"Senescence Stress Arrest","old","old_2",0.0445233310677029,0.00151821862348178,274
+"Translation Biosynthetic","young","young_1",0.167953237121897,0.152173913043478,262
+"Translation Biosynthetic","young","young_2",0.141088329880861,0.110944527736132,262
+"Translation Biosynthetic","old","old_1",0.0186409454847045,0,282
+"Translation Biosynthetic","old","old_2",0.0202713424309743,0,274
